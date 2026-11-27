@@ -41,6 +41,7 @@ Discord pfp: <img width="377" height="318" alt="Screenshot 2026-11-11 124748" sr
 
 ___
 
+<img width="1600" height="900" alt="uughhh" src="https://github.com/user-attachments/assets/6a0acded-6bb3-4a69-9617-49030cbe360b" />
 
 
 
@@ -54,3 +55,6 @@ Discord pfp: <img width="377" height="318" alt="Screenshot 2026-11-11 100705" sr
 
 >[!WARNING]
 >More to be added soon, things might change!
+
+<img width="1600" height="900" alt="barkabrkbakrbbrk" src="https://github.com/user-attachments/assets/f3877ddc-22e6-4848-b259-70af411f1d4e" />
+
