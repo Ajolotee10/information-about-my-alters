@@ -14,7 +14,7 @@
 
 **Alters have different roles?**
 
- - Yes!
+ - Yes! Each one has their own purpose to help the system or just survive. Some roles are: Host, littles, protectors, gatekeepers, persecutors, sexual... etc.
 
 ___
 
